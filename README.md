@@ -1,5 +1,3 @@
-# Code-3-patrol
-Police simulator game
 <!DOCTYPE html>
 <html lang="en">
 <head>
